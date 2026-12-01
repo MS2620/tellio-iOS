@@ -2,8 +2,8 @@
   "name": "Tellio for iPhone and iPad",
   "identifier": "io.github.ms2620.tellio-ios",
   "subtitle": "A free player for your own addons and IPTV account.",
-  "website": "https://github.com/MS2620/tellio-iOS",
-  "iconURL": "https://raw.githubusercontent.com/MS2620/tellio-iOS/main/Resources/AppIcon.png",
+  "website": "https://github.com/MS2620/tellio",
+  "iconURL": "https://raw.githubusercontent.com/MS2620/tellio/main/ios/Resources/AppIcon.png",
   "tintColor": "6E5BFF",
   "apps": [
     {
@@ -12,79 +12,19 @@
       "developerName": "MS2620",
       "subtitle": "A free player for your own addons and IPTV account.",
       "localizedDescription": "Tellio plays what you bring: your IPTV provider's login or M3U playlist for live TV, and your addons for films and series. On top of that it adds artwork, a proper TV guide, sports with live scores, multiview, reminders, Trakt sync and more.\n\nTellio doesn't include any channels, films or streams. It only plays what your own IPTV account and addons provide.",
-      "iconURL": "https://raw.githubusercontent.com/MS2620/tellio-iOS/main/Resources/AppIcon.png",
+      "iconURL": "https://raw.githubusercontent.com/MS2620/tellio/main/ios/Resources/AppIcon.png",
       "tintColor": "6E5BFF",
       "category": "entertainment",
       "screenshots": [],
       "versions": [
         {
-          "version": "0.1.23",
-          "buildVersion": "23",
-          "date": "2026-11-24T19:34:29Z",
-          "localizedDescription": "Tidier addon rows on a match's page\n\nWhat changed\n- Shared code: updated to the addon listing cleanup. Matches in brackets are recognised, row titles and the line under them are tidier, \"may be showing it\" is stricter, and duplicate rows are combined.\n- Match page: addon rows show the tidied title and channel. Long-press lists each source by quality and label.\n- Package: the shared code's new Tests folder is excluded, because those checks run on their own in the shared repo.\n\n---\nThird-party components in this build:\n- https://github.com/superuser404notfound/AetherEngine @ 7.73.0\n- https://github.com/superuser404notfound/FFmpegBuild @ 3.19.0\n- https://github.com/superuser404notfound/LibDovi @ 2.2.0\n- https://github.com/getsentry/sentry-cocoa @ 9.35.0\n- https://github.com/kishikawakatsumi/SMBClient @ 0.3.1",
-          "downloadURL": "https://github.com/MS2620/tellio-iOS/releases/download/build-23/Tellio.ipa",
-          "size": 17306152,
-          "sha256": "705b1d22af34f61c7ccff8025e1cf02fa05df883855a7fe71f40fc0fbe7e5724",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.21",
-          "buildVersion": "21",
-          "date": "2026-11-24T18:49:01Z",
-          "localizedDescription": "Fix competition games showing under Today\n\nOngoing games from a followed competition showed under Today as well as in the competition's row. Now Today only has the followed teams' games; a followed team's own game still shows in both, as intended.\n\n---\nThird-party components in this build:\n- https://github.com/superuser404notfound/AetherEngine @ 7.73.0\n- https://github.com/superuser404notfound/FFmpegBuild @ 3.19.0\n- https://github.com/superuser404notfound/LibDovi @ 2.2.0\n- https://github.com/getsentry/sentry-cocoa @ 9.35.0\n- https://github.com/kishikawakatsumi/SMBClient @ 0.3.1",
-          "downloadURL": "https://github.com/MS2620/tellio-iOS/releases/download/build-21/Tellio.ipa",
-          "size": 17294104,
-          "sha256": "3170e31c3cdd03bbd356316c36c4c3f173039f28403411d44a266a77b332c160",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.18",
-          "buildVersion": "18",
-          "date": "2026-11-24T18:25:19Z",
-          "localizedDescription": "Merge pull request #7 from MS2620/follow-competitions\n\nShow today in followed competitions\n\n---\nThird-party components in this build:\n- https://github.com/superuser404notfound/AetherEngine @ 7.73.0\n- https://github.com/superuser404notfound/FFmpegBuild @ 3.19.0\n- https://github.com/superuser404notfound/LibDovi @ 2.2.0\n- https://github.com/getsentry/sentry-cocoa @ 9.35.0\n- https://github.com/kishikawakatsumi/SMBClient @ 0.3.1",
-          "downloadURL": "https://github.com/MS2620/tellio-iOS/releases/download/build-18/Tellio.ipa",
-          "size": 17293809,
-          "sha256": "ca74a96663b5bc2cb079236ac5e2b32206cd69cae90b6b5277011945843c1306",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.16",
-          "buildVersion": "16",
-          "date": "2026-11-24T18:08:12Z",
-          "localizedDescription": "Merge pull request #6 from MS2620/better-matching\n\nBetter addon matching, and each source listed once\n\n---\nThird-party components in this build:\n- https://github.com/superuser404notfound/AetherEngine @ 7.73.0\n- https://github.com/superuser404notfound/FFmpegBuild @ 3.19.0\n- https://github.com/superuser404notfound/LibDovi @ 2.2.0\n- https://github.com/getsentry/sentry-cocoa @ 9.35.0\n- https://github.com/kishikawakatsumi/SMBClient @ 0.3.1",
-          "downloadURL": "https://github.com/MS2620/tellio-iOS/releases/download/build-16/Tellio.ipa",
-          "size": 17258987,
-          "sha256": "47302571d50b734d9a296189f103fac5d767a32f12cff6644e69c5695b197990",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.13",
-          "buildVersion": "13",
-          "date": "2026-11-24T17:21:09Z",
-          "localizedDescription": "Merge pull request #5 from MS2620/addon-categories\n\nSwitch addons off and choose what they're searched for\n\n---\nThird-party components in this build:\n- https://github.com/superuser404notfound/AetherEngine @ 7.73.0\n- https://github.com/superuser404notfound/FFmpegBuild @ 3.19.0\n- https://github.com/superuser404notfound/LibDovi @ 2.2.0\n- https://github.com/getsentry/sentry-cocoa @ 9.35.0\n- https://github.com/kishikawakatsumi/SMBClient @ 0.3.1",
-          "downloadURL": "https://github.com/MS2620/tellio-iOS/releases/download/build-13/Tellio.ipa",
-          "size": 17235194,
-          "sha256": "16b97f6bbeb3ac2da0b41fe5d48460621aa7d79dff6a1e11f58eb6e90eb2ace7",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.10",
-          "buildVersion": "10",
-          "date": "2026-11-24T16:23:31Z",
-          "localizedDescription": "Merge pull request #4 from MS2620/match-reminders\n\nRemind about matches and let reminders go off earlier\n\n---\nThird-party components in this build:\n- https://github.com/superuser404notfound/AetherEngine @ 7.73.0\n- https://github.com/superuser404notfound/FFmpegBuild @ 3.19.0\n- https://github.com/superuser404notfound/LibDovi @ 2.2.0\n- https://github.com/getsentry/sentry-cocoa @ 9.35.0\n- https://github.com/kishikawakatsumi/SMBClient @ 0.3.1",
-          "downloadURL": "https://github.com/MS2620/tellio-iOS/releases/download/build-10/Tellio.ipa",
-          "size": 17207447,
-          "sha256": "13d817f9e9d08b458f24f68012b5b575df6583ae9e22e3a0378db67039c16a5b",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "0.1.7",
-          "buildVersion": "7",
-          "date": "2026-11-24T14:39:01Z",
-          "localizedDescription": "Merge pull request #3 from MS2620/build-from-main\n\nBuild and publish from main\n\n---\nThird-party components in this build:\n- https://github.com/superuser404notfound/AetherEngine @ 7.73.0\n- https://github.com/superuser404notfound/FFmpegBuild @ 3.19.0\n- https://github.com/superuser404notfound/LibDovi @ 2.2.0\n- https://github.com/getsentry/sentry-cocoa @ 9.35.0\n- https://github.com/kishikawakatsumi/SMBClient @ 0.3.1",
-          "downloadURL": "https://github.com/MS2620/tellio-iOS/releases/download/build-7/Tellio.ipa",
-          "size": 17123653,
-          "sha256": "14323cb756d0a3f23cd499c75dd69614ec578fd9ae82564bc37b9016c6a9e9c0",
+          "version": "0.1.101",
+          "buildVersion": "101",
+          "date": "2026-12-01T23:20:26Z",
+          "localizedDescription": "Build the iPhone and iPad app from this repository\n\nThe iPhone/iPad app now uses the Apple TV app's shared code directly\ninstead of through a submodule of this same repository.\n\n- Package.swift and xtool.yml move to the repository root, so the package\n  can include Sources/Core, Sources/Services and Shared; everything\n  iPhone-only stays in ios/. Build with ios/Scripts/run.sh or\n  ios/Scripts/package.sh from the root.\n- Removes the Vendor/tellio submodule, and the copies of the licence,\n  contributing guide and AltStore script that this repository already has.\n- New workflow, build-ios.yml (\"Build iPhone and iPad\"): runs only for\n  ios/, the package files and the shared code it uses, and publishes\n  ios-build-N pre-releases. Build numbers start at 101 so they follow on\n  from the old repository's (up to 23), and SideStore/AltStore see each\n  new build as newer.\n- The iPhone source for SideStore, AltStore and LiveContainer is now\n  altstore-ios.json on this repository's altstore branch, next to the\n  Apple TV one. Both builds retry their push if the other got there first.\n- The Apple TV build ignores ios/ and the package files.\n- Update checks: the iPhone app looks for ios-build-N releases (it was\n  picking up the Apple TV builds), and the Apple TV and Windows apps read\n  more releases now that three apps publish here.\n- Links to issues, downloads and the app icon point at this repository,\n  and the READMEs and contributing guide describe all three apps.\n\n---\nThird-party components in this build:\n- https://github.com/superuser404notfound/AetherEngine @ 7.73.0\n- https://github.com/superuser404notfound/FFmpegBuild @ 3.19.0\n- https://github.com/superuser404notfound/LibDovi @ 2.2.0\n- https://github.com/getsentry/sentry-cocoa @ 9.35.0\n- https://github.com/kishikawakatsumi/SMBClient @ 0.3.1",
+          "downloadURL": "https://github.com/MS2620/tellio/releases/download/ios-build-101/Tellio.ipa",
+          "size": 17303890,
+          "sha256": "986927b91026a8cba73d392d6f3a14a14c9ad723f4dbefd053fcf04106e010ba",
           "minOSVersion": "26.0"
         }
       ],
