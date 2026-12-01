@@ -1,0 +1,45 @@
+name: Keep the old source up to date
+
+# Tellio for iPhone and iPad is now built in https://github.com/MS2620/tellio.
+# People who added this repository's SideStore/AltStore/LiveContainer source keep getting
+# updates: every hour this copies the new source over altstore.json on the altstore branch.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-source
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Copy altstore-ios.json from the tellio repository
+        run: |
+          set -euo pipefail
+          url="https://raw.githubusercontent.com/MS2620/tellio/altstore/altstore-ios.json"
+          # Not published yet (before the first iPhone build in tellio): leave the old file alone.
+          if ! curl -fsSL "$url" -o new.json; then
+            echo "No altstore-ios.json in tellio yet; nothing to copy."
+            exit 0
+          fi
+          python3 -c "import json,sys; d=json.load(open('new.json')); assert d.get('apps'), 'empty source'"
+
+          git clone -q --depth 1 --branch altstore \
+            "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" feed
+          if cmp -s new.json feed/altstore.json; then
+            echo "Already up to date."
+            exit 0
+          fi
+          cp new.json feed/altstore.json
+          cd feed
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add altstore.json
+          git commit -q -m "Copy altstore.json from MS2620/tellio"
+          git push -q origin HEAD:altstore
